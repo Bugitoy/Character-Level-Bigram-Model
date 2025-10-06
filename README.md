@@ -16,7 +16,6 @@
 
 ### How to run
 ```bash
-cd ng-video-lecture
 python bigram.py
 ```
 
